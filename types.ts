@@ -1,5 +1,5 @@
 
-export type GameId = 'SNAKE' | 'MEMORY' | 'TIC_TAC_TOE' | 'NEON_RACER' | 'CYBER_STACK';
+export type GameId = 'SNAKE' | 'MEMORY' | 'TIC_TAC_TOE' | 'NEON_RACER' | 'CYBER_STACK' | 'CYBER_CRAFT' | 'NEON_PET' | 'CYBER_DUEL';
 
 export interface User {
   id: string;
@@ -19,6 +19,7 @@ export interface Game {
   color: string;
   category?: '2D' | '3D';
   isPremiumOnly?: boolean;
+  tags?: string[];
 }
 
 export enum GameStatus {
